@@ -1,0 +1,1 @@
+\nopenpyxl\npython-dateutil\nxlrd\n

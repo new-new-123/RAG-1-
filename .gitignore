@@ -1,0 +1,37 @@
+# Python相关（忽略Python编译文件、虚拟环境等）
+__pycache__/
+*.py[cod]
+*.so
+.env
+venv/
+env/
+.venv/
+.python-version
+22.py
+
+
+# 数据/模型文件（体积大，不上传Git）
+data/
+models/
+datasets/
+*.pth
+*.bin
+*.ckpt
+vector_store/
+reports/
+bge-large-zh-v1___5/
+
+
+# IDE/编辑器配置（忽略IDE的缓存和配置文件）
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store  # Mac系统的隐藏文件
+
+
+# 日志/缓存（忽略日志和临时缓存）
+logs/
+*.log
+*.tmp
+*.cache

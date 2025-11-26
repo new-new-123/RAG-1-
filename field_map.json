@@ -1,0 +1,14 @@
+{
+  "text_fields": [
+    "chief_complaint",
+    "history",
+    "notes"
+  ],
+  "meta_fields": [
+    "record_id",
+    "patient_id",
+    "date",
+    "age",
+    "sex"
+  ]
+}
