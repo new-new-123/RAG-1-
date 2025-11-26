@@ -1,0 +1,2 @@
+# RAG-1-
+基于langchain框架的RAG，支持txt文档和结构化数据，将txt文档知识存入chromadb向量库，结构化数据存入MYSQL数据中。并将基于streamlit生成前段交互页面
